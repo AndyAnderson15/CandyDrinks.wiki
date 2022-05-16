@@ -85,7 +85,7 @@
 				
 
 
- // BACK END \\
+BACK END 
 
 1. Crear e intalación de packetes
 
@@ -186,7 +186,9 @@
 		- findOneAndDelete: metodo utilizado para eliminar y se necesita el parametro del id	
 		- y el mensaje (msg) 
  
-                                                          // INTEGRACION DE FRONT END Y BACK END \\
+
+INTEGRACION DE FRONT END Y BACK END
+
 
 1. Obtener listado de los productos
 
