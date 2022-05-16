@@ -35,37 +35,44 @@
 			*contructor para que se pueda inicializar las variables.
 
 4. Rutas
+
 		-app-routing.module.ts
 			* Se crea las rutas de los componentes creados anteriormente.
 		-  redirectTo, pathMatch : redirecciona la pagina si una ruta no existe.
 			* full: comparamos toda la url
 
 5. Listar productos
+
 		-uiGradients
 			* Fondos en style.css el global para todo
 			* listar-producto.component.html : generar titulo, tabla, boton y estilos
 
 6. FontAwesome y Google Fonts
+
 		- https://cdnjs.com/libraries/font-awesome : copiar la url de la version mas reciente, pegar en index.html (global)
 		- https://fonts.google.com/specimen/Montserrat: Tipo de letra (titulo) diferente utilizando Google Fonts: index.html y style.css (global)
 
 7. Crear productos
+
 		-Boton nuevo (listar-producto.component.html)
 			* routerLink: /  (ruta absoluta)
 		- crear-producto.component.html
 			* Formulario
 
 8. Formulario Reactivo de Angular
+
 		- Reactive Forms:  en el modulo raiz (app.module.ts) importar ReactiveFormsModule 
 		- crear-producto.component.ts :  FormBuilder (grupo de controles) , inyectamos en el constructor, se hizo el formulario y las validaciones.
 		- enlazar con el formulario (property binding)
 		- enlazar variables (formControlName)
 
 9. Validaciones
+
 		- *ngIf y touched : campo si está vacio y hacer foco en el campo.
 		- boton disabled : cuando se llena todos los campos se habilita.
 
 10. Routing y Toastr
+
 		- crear-producto.component.ts (metodo agregar): crear constante PRODUCTO, para guardar en cada una de las variables lo que obtenemos del formulario
 			* constructor añadir: private router
 			* (metodo agregar) : añadir navigate (boton aceptar)
