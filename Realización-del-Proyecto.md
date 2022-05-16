@@ -170,7 +170,7 @@ BACK END
 			* try, catch con .json hacia el cliente con los productos creados anteriormente.
 		- se realiza las pruebas en POSTMAN para verificar el GET de obtener el producto
 
-12. Actulizar producto
+12. Actualizar producto
 
 		- producto.js : crear put (ruta) 
 		- peticion a la DB, findById me encuentra el id especificado
