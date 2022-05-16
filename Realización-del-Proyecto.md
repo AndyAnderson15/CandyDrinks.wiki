@@ -84,9 +84,11 @@
 				* import { ToastrModule } from 'ngx-toastr';
 				
 
+
 									// BACK END \\
 
 1. Crear e intalación de packetes
+
 		- nueva carpeta (servidor), ingresar.
 		- Terminal Visual Studio Code:
 			*npm init
@@ -95,16 +97,19 @@
 				*npm install express mongoose dotenv
 		
 2. Configuración nodemon
+
 		- packaje.json: ingresar en scripts ("dev": "nodemon .")
 			*crear un index.js con un consol.log y comprobar en el terminal con (npm run dev)
 
 3. Configuración de servidor
+
 		- index.js:
 			*crear servidor, constante.
 			*instancia app sea por el puerto 4000
 			*ruta: peticion get a la url, rut fuction recibe una request y un response.
 
 4. Configuración MongoDB Atlas y MongoDB Compass
+
 		- https://www.mongodb.com/
 			* Logearse con su correo preferencial.
 			* Database Access (crear usuario)
@@ -118,6 +123,7 @@
 			* crear database 
 
 5. Conección a la Base de Datos desde NodeJS
+
 		- crear un .env (sugiere instalar una extension en Visual Studio Code) es : DotENV
 		- copiar la cadena de conexion (base creada y usuario)
 		- libreria dotenv (variables de entorno) y acceder con path al archivo .env
@@ -126,6 +132,7 @@
 		- index.js : crear constante para requerir el archivo que se crea para la conexion a la base con el metodo.
 
 6. Configuración de Rutas
+
 		-  para que sea mejor mantenible y recargable el index.js
 		- se crea un carpeta y el producto.js
 			* se crea el post 
@@ -134,39 +141,47 @@
 			* realizar prueba de POST
 
 7. Controlador Producto
+
 		- crear carpeta, archivo .js con un array function
 		- añadir en constante producto.js
 
 8. Enviar datos a la API
+
 		- POSTMAN (body), realizar prueba ingresando datos (undefined)
 		- se crea un json para habilitar que se pueda ingresar json a nuestra applicación
 
 9. Definicion del modelo Mongoose
+
 		- modelar y crear el esquema de la base de datos
 		- los modelos normalmente se le coloca con letra mayúscula al principio
 		- Schema recibe como parametro un objeto  
 		- Validaciones de las variables creadas, se añade la fecha de creación
 
 10. Crear producto en DB
+
 		- productoController.js : exportar crearProducto recibe (resquest y response)
 		- se agrega un try, catch que reciba el body
 		- se realiza las pruebas en POSTMAN para verificar el POST de creación del producto
 
 11. Obtener todos los productos
+
 		- producto.js : crear get (ruta) 
 		- productoController.js: exportar obtenerProductos es asincrono porque se hace peticiones a la DB
 			* try, catch con .json hacia el cliente con los productos creados anteriormente.
 		- se realiza las pruebas en POSTMAN para verificar el GET de obtener el producto
 
 12. Actulizar producto
+
 		- producto.js : crear put (ruta) 
 		- peticion a la DB, findById me encuentra el id especificado
 		- findOneAndUpdate: se necesita el id (el que se recibe de tal manera), las variables reemplazadas y new de nuevo
 
 13. Obtener un producto
+
 		- producto.js : crear get (ruta) 
 		
 14. Eliminar  producto
+
 		- producto.js : crear delete (ruta) 
 		- findOneAndDelete: metodo utilizado para eliminar y se necesita el parametro del id	
 		- y el mensaje (msg) 
@@ -174,6 +189,7 @@
                                                           // INTEGRACION DE FRONT END Y BACK END \\
 
 1. Obtener listado de los productos
+
 		- importar: HttpClientModule en app.module.ts	
 		- producto.service: hacer las peticiones http
 				*crear metodo getProductos: Observable (se utiliza para ser peticiones asincronas) y añadir return
@@ -186,20 +202,24 @@
 				
 
 1. Listar todos los productos
+
 		- Crear array listProductos y se igual al data.
 		- Crear en tr el ngFor con el array listProductos
 		- Crear la interpolación de las variables
 		- Crear en tr el ngIf con listProductos, para cuando no tenga productos se muestre mensaje no existe.
 
 2. Eliminar productos
+
 		- crear metodo eliminarProducto en producto.service.ts  tipo delete
 		- listar-producto.component.ts : crear metodo (funciona en click) 
 		
 3. Guardar productos
+
 		- crear metodo guardarProducto en producto.service.ts  tipo post
 		-	crear-producto.component.ts	: se crea el guardarProducto con this
 
 4. Editar producto
+
 		- crear metodo obtenerProducto en producto.service.ts  tipo get
 		- crear-producto.component.ts	: crear una variable titulo para que me cambie cuando sea editar o crear 
 			* crear-producto.component.html : interpolación y uppercase (todo con mayúscula)
