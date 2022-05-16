@@ -6,7 +6,8 @@
 		* ng new cliente
 
 2. Poner el boostrap
-	   -Terminal de Visual Studio Code (adentro de carpeta que se va a utilizar)
+
+	        - Terminal de Visual Studio Code (adentro de carpeta que se va a utilizar)
 			*npm install bootstrap@5.2.0-beta1
 
 		- ver packaje.json
@@ -18,6 +19,7 @@
 			* agregar "node_modules/bootstrap/dist/css/bootstrap.min.css"
 			
 3. Crear carpetas
+
 		- components: 
 		- services: utilizamos para tres cosas: 
 			* Hacer peticiones http hacia un backend
