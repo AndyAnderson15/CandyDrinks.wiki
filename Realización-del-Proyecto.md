@@ -1,17 +1,19 @@
                                                         // FRONT END \\
 												
 1. CREAR PROYECTO 
+
 	   -Terminal de Visual Studio Code (adentro de carpeta que se va a utilizar)
 		* ng new cliente
 
 2. Poner el boostrap
 	   -Terminal de Visual Studio Code (adentro de carpeta que se va a utilizar)
 			*npm install bootstrap@5.2.0-beta1
+
 		- ver packaje.json
 			* dependencias tiene el boostrap y si tiene arroba adelante son dependencias propias de angular
 			* y dependencias de terceros
 			
-		- ver angular.json	(opcional)
+		- ver angular.json (opcional)
 			* styles tenemos un array 
 			* agregar "node_modules/bootstrap/dist/css/bootstrap.min.css"
 			
