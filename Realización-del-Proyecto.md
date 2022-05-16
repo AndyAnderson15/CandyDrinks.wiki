@@ -85,7 +85,8 @@
 				
 
 
-                                                                  // BackEnd \\
+ // BACK END \\
+
 1. Crear e intalación de packetes
 
 		- nueva carpeta (servidor), ingresar.
