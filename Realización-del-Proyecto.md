@@ -1,4 +1,4 @@
-							              // FRONT END \\
+		#FRONT END
 												
 1. CREAR PROYECTO 
 	   -Terminal de Visual Studio Code (adentro de carpeta que se va a utilizar)
